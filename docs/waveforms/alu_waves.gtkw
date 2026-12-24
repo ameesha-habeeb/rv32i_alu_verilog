@@ -1,0 +1,48 @@
+[*]
+[*] GTKWave Analyzer v4.0.0-prealpha (e40ba79) (w)1999-2022 BSI
+[*] Thu Dec 24 06:54:28 2026
+[*]
+[dumpfile] "/headless/projects/rv32i_alu_verilog/sim/alu.vcd"
+[dumpfile_mtime] "Thu Dec 24 05:48:32 2026"
+[dumpfile_size] 6308
+[savefile] "/headless/projects/rv32i_alu_verilog/docs/waveforms/rv32i_alu_verilog.gtkw"
+[timestart] 0
+[size] 1850 913
+[pos] -829 -1
+*0.000000 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+[treeopen] tb_alu.
+[sst_width] 228
+[signals_width] 126
+[sst_expanded] 1
+[sst_vpaned_height] 359
+@22
+tb_alu.dut32.a[31:0]
+tb_alu.dut32.alu_op[3:0]
+tb_alu.dut32.b[31:0]
+@28
+tb_alu.dut32.carry
+tb_alu.dut32.invalid_op
+tb_alu.dut32.negative
+tb_alu.dut32.overflow
+@22
+tb_alu.dut32.result[31:0]
+@28
+tb_alu.dut32.zero
+@22
+tb_alu.dut32.b_mux[31:0]
+@420
+tb_alu.dut32.OP_ADD
+tb_alu.dut32.OP_AND
+tb_alu.dut32.OP_OR
+tb_alu.dut32.OP_SLL
+tb_alu.dut32.OP_SLT
+tb_alu.dut32.OP_SLTU
+@421
+tb_alu.dut32.OP_SRA
+@420
+tb_alu.dut32.OP_SRL
+tb_alu.dut32.OP_SUB
+tb_alu.dut32.OP_XOR
+tb_alu.dut32.SHAMT_W
+[pattern_trace] 1
+[pattern_trace] 0
