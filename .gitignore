@@ -1,0 +1,6 @@
+*.vcd
+*.out
+*.vvp
+sim/*_sim
+synthesis/netlist/*
+!synthesis/netlist/.gitkeep
